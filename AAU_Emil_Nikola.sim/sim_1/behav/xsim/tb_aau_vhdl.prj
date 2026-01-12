@@ -1,0 +1,13 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../AAU_Emil_Nikola.srcs/sources_1/new/arithmetic_unit.vhd" \
+"../../../../AAU_Emil_Nikola.srcs/sources_1/new/Data_interface.vhd" \
+"../../../../AAU_Emil_Nikola.srcs/sources_1/new/klopny_obvod.vhd" \
+"../../../../AAU_Emil_Nikola.srcs/sources_1/new/deserializer.vhd" \
+"../../../../AAU_Emil_Nikola.srcs/sources_1/new/serializer.vhd" \
+"../../../../AAU_Emil_Nikola.srcs/sources_1/new/SPInterface.vhd" \
+"../../../../AAU_Emil_Nikola.srcs/sources_1/new/top_aau.vhd" \
+"../../../../AAU_Emil_Nikola.srcs/sources_1/new/template_tb.vhd" \
+
+# Do not sort compile order
+nosort

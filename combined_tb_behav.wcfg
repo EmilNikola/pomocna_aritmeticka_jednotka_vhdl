@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_aau_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_aau" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000 us"></ZoomStartTime>
+      <ZoomEndTime time="122.150001 us"></ZoomEndTime>
+      <Cursor1Time time="40.200000 us"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="249"></NameColumnWidth>
+      <ValueColumnWidth column_width="116"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="27" />
+   <wvobject fp_name="/tb_aau/run_clk_gen" type="logic">
+      <obj_property name="ElementShortName">run_clk_gen</obj_property>
+      <obj_property name="ObjectShortName">run_clk_gen</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/dut_mosi" type="array">
+      <obj_property name="ElementShortName">dut_mosi</obj_property>
+      <obj_property name="ObjectShortName">dut_mosi</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/dut_miso" type="array">
+      <obj_property name="ElementShortName">dut_miso</obj_property>
+      <obj_property name="ObjectShortName">dut_miso</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/we_data_fr1" type="logic">
+      <obj_property name="ElementShortName">we_data_fr1</obj_property>
+      <obj_property name="ObjectShortName">we_data_fr1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/we_data_fr2" type="logic">
+      <obj_property name="ElementShortName">we_data_fr2</obj_property>
+      <obj_property name="ObjectShortName">we_data_fr2</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/add_res" type="array">
+      <obj_property name="ElementShortName">add_res[15:0]</obj_property>
+      <obj_property name="ObjectShortName">add_res[15:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/mul_res" type="array">
+      <obj_property name="ElementShortName">mul_res[15:0]</obj_property>
+      <obj_property name="ObjectShortName">mul_res[15:0]</obj_property>
+      <obj_property name="Radix">BINARYRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/data_out" type="array">
+      <obj_property name="ElementShortName">data_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">data_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/data_in" type="array">
+      <obj_property name="ElementShortName">data_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">data_in[15:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/SPI/MISO_ser/next_data" type="array">
+      <obj_property name="ElementShortName">next_data[16:0]</obj_property>
+      <obj_property name="ObjectShortName">next_data[16:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/SPI/MISO_ser/data_inter" type="array">
+      <obj_property name="ElementShortName">data_inter[16:0]</obj_property>
+      <obj_property name="ObjectShortName">data_inter[16:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/DATA/present_state" type="other">
+      <obj_property name="ElementShortName">present_state</obj_property>
+      <obj_property name="ObjectShortName">present_state</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/DATA/result_switch" type="logic">
+      <obj_property name="ElementShortName">result_switch</obj_property>
+      <obj_property name="ObjectShortName">result_switch</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/AU/data1" type="array">
+      <obj_property name="ElementShortName">data1[15:0]</obj_property>
+      <obj_property name="ObjectShortName">data1[15:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/AU/data2" type="array">
+      <obj_property name="ElementShortName">data2[15:0]</obj_property>
+      <obj_property name="ObjectShortName">data2[15:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/AU/mull" type="array">
+      <obj_property name="ElementShortName">mull[15:0]</obj_property>
+      <obj_property name="ObjectShortName">mull[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/AU/addd" type="array">
+      <obj_property name="ElementShortName">addd[15:0]</obj_property>
+      <obj_property name="ObjectShortName">addd[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/AU/add_res_in" type="array">
+      <obj_property name="ElementShortName">add_res_in[16:0]</obj_property>
+      <obj_property name="ObjectShortName">add_res_in[16:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/AU/mul_res_in" type="array">
+      <obj_property name="ElementShortName">mul_res_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mul_res_in[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/SPI/load_data" type="logic">
+      <obj_property name="ElementShortName">load_data</obj_property>
+      <obj_property name="ObjectShortName">load_data</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/AU/data_fr1" type="array">
+      <obj_property name="ElementShortName">data_fr1[15:0]</obj_property>
+      <obj_property name="ObjectShortName">data_fr1[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/AU/data_fr2" type="array">
+      <obj_property name="ElementShortName">data_fr2[15:0]</obj_property>
+      <obj_property name="ObjectShortName">data_fr2[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/SPI/SCLK_sync" type="logic">
+      <obj_property name="ElementShortName">SCLK_sync</obj_property>
+      <obj_property name="ObjectShortName">SCLK_sync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/SPI/CS_b_sync" type="logic">
+      <obj_property name="ElementShortName">CS_b_sync</obj_property>
+      <obj_property name="ObjectShortName">CS_b_sync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_aau/i_dut/SPI/MOSI_sync" type="logic">
+      <obj_property name="ElementShortName">MOSI_sync</obj_property>
+      <obj_property name="ObjectShortName">MOSI_sync</obj_property>
+   </wvobject>
+</wave_config>

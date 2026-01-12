@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="emiln" Host="EMILNIKOLA" Pid="7240" HostCore="22" HostMemory="033680281600">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado.bat" Owner="emiln" Host="EMILNIKOLA" Pid="2684" HostCore="22" HostMemory="033680281600">
+    </Process>
+</ProcessHandle>
