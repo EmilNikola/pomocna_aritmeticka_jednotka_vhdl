@@ -125,11 +125,11 @@ stimuli : process begin
         CS_b <= '1';
     wait for 0.1us;
     CS_b <= '0';
-    wait for 1.6us;
+    wait for 1us;
         CS_b <= '1';
     wait for 0.1us;
     CS_b <= '0';
-    wait for 1.6us;
+    wait for 2us;
         CS_b <= '1';
     wait for 0.1us;
     CS_b <= '0';

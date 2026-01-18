@@ -21,7 +21,7 @@ begin
         elsif shift_en = '0' and fall_edg_sclk = '1' then
             case DIRECTION is
                 when 0 => next_data <= '0' & data_inter(WIDTH downto 1); --LSB first TAKTO TO BUDE V PROJEKTU
-                when 1 => next_data <= data_inter(WIDTH-2 downto 0) & '0'; --MSB first; ted je spatne
+                when 1 => next_data <= data_inter(WIDTH-2 downto 0) & '0'; --MSB first; ted po nejakych zmenach nefunguje
                 when others => next_data <= data & '0';
             end case;
         else

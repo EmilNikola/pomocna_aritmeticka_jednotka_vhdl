@@ -135,9 +135,9 @@ frame_check_comb : process (ris_edg_sclk, CS_b_sync, counter_present, counter_en
     else
         if (CS_b_sync = '1') then
             counter_en_next <= '1';
-            if (ris_edg_sclk = '1') then
+            --if (ris_edg_sclk = '1') then
                 true_end_reg <= '1';
-            end if;
+            --end if;
             rst_c <= '1';
         elsif (ris_edg_sclk = '1') then
             if (mem = '0' and CS_b_sync = '0' and counter_en = '1') then

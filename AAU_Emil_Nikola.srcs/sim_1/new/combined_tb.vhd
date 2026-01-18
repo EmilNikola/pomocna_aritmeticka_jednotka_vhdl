@@ -37,7 +37,7 @@ end combined_tb;
 
 architecture testbench of combined_tb is
 
-constant c_CLK_PER : time := 10ns;
+constant c_CLK_PER : time := 20ns;
 constant SCLK_PER : time := 0.1us;
 
 constant WIDTH : natural := 16;
